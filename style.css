@@ -1,0 +1,163 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'PT Serif', sans-serif;
+}
+
+body {
+    background-color: #b9d2f0;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    color: rgb(44, 76, 102);
+    font-size: 80px;
+    font-weight: bold;
+}
+
+main {
+    max-width: 900px;
+    margin: auto;
+}
+
+section {
+    background: #f5f8fc;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+
+    box-sizing: border-box;
+    box-shadow: 2px 2px 6px rgb(176, 196, 212);
+}
+
+section h2 {
+    margin-bottom: 15px;
+    color: rgb(77, 123, 161);
+    text-align: center;
+}
+
+form div {
+    margin-bottom: 10px;
+    color: #5a7082;
+}
+
+input[type="text"],
+input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+}
+
+input[type="checkbox"] {
+    margin-left: 10px;
+}
+
+button {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+#searchSubmit {
+    background-color: #3498db;
+    color: white;
+
+    width: 100%;
+    font-weight: bold;
+}
+
+#searchBook label {
+    color: #5a7082;
+}
+
+#bookFormSubmit {
+    width: 100%;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#bookFormSubmit:hover {
+    background-color: #07538f;
+}
+
+#searchSubmit:hover {
+    background-color: #07538f;
+}
+
+[data-testid="bookItemIsCompleteButton"]:hover {
+    background-color: #6cf07a;
+}
+
+[data-testid="bookItemEditButton"]:hover {
+    background-color: #dedb85;
+}
+
+[data-testid="bookItemDeleteButton"]:hover {
+    background-color: #f06565;
+}
+
+[data-testid="bookItem"] {
+    border: 1px solid #eee;
+    border-radius: 6px;
+    padding: 12px;
+    margin-bottom: 10px;
+    background: #fafafa;
+}
+
+[data-testid="bookItemTitle"] {
+    margin-bottom: 5px;
+    color: #2c3e50;
+}
+
+[data-testid="bookItemIsCompleteButton"] {
+    background: #15cf7b;
+    color: black;
+}
+
+[data-testid="bookItemEditButton"] {
+    background: #ebeb1e;
+    color: black;
+}
+
+[data-testid="bookItem"] button {
+    margin-right: 5px;
+}
+
+[data-testid="bookItemDeleteButton"] {
+    background: #e81e1e;
+    color: black;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    button {
+        width: 100%;
+        margin-top: 5px;
+    }
+}
